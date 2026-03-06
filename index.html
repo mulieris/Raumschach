@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raumschach — 3D Space Chess</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-top">
+        <h1 data-i18n="title">Raumschach</h1>
+        <div class="lang-wrap">
+          <span class="lang-label" data-i18n="language">Język</span>
+          <select id="langSelect" class="lang-select" aria-label="Language"></select>
+        </div>
+      </div>
+      <p class="subtitle" data-i18n="subtitle">Szachy kosmiczne — 5×5×5</p>
+      <div class="game-status" id="gameStatus"></div>
+      <div class="controls">
+        <button id="newGame" class="btn" data-i18n="newGame">Nowa gra</button>
+        <button id="undoMove" class="btn btn-secondary" data-i18n="undo">Cofnij ruch</button>
+      </div>
+    </header>
+
+    <main class="game-container">
+      <div class="scene-3d">
+        <div class="levels-container" id="levelsContainer"></div>
+      </div>
+      <div class="level-selector">
+        <span class="level-label" data-i18n="level">Poziom</span>
+        <div class="level-tabs" id="levelTabs">
+          <button class="level-tab active" data-level="0">A</button>
+          <button class="level-tab" data-level="1">B</button>
+          <button class="level-tab" data-level="2">C</button>
+          <button class="level-tab" data-level="3">D</button>
+          <button class="level-tab" data-level="4">E</button>
+        </div>
+      </div>
+    </main>
+
+    <aside class="rules-panel">
+      <h3 data-i18n="rules">Zasady</h3>
+      <ul>
+        <li data-i18n="rook">Wieża (W) — wzdłuż linii</li>
+        <li data-i18n="bishop">Goniec (G) — po przekątnych płaszczyzn</li>
+        <li data-i18n="unicorn">Jednorożec (J) — po przekątnych 3D</li>
+        <li data-i18n="knight">Skoczek (S) — ruch L</li>
+        <li data-i18n="queen">Hetman (H) — Wieża + Goniec + Jednorożec</li>
+        <li data-i18n="king">Król (K) — jak hetman, o 1 pole</li>
+        <li data-i18n="pawn">Pion (P) — do przodu/w górę lub w dół</li>
+      </ul>
+      <p class="notation" data-i18n="notation">Poziomy: A (białe) → E (czarne)</p>
+    </aside>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
