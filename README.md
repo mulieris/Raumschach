@@ -1,39 +1,39 @@
 # Raumschach — 3D Space Chess
 
-Веб-реализация **Raumschach** (нем. «космические шахматы») — классического варианта трёхмерных шахмат на доске 5×5×5, изобретённого Фердинандом Мааком в 1907 году.
+A browser implementation of **Raumschach** (German for "space chess") — the classic 3D chess variant on a 5×5×5 board, invented by Ferdinand Maack in 1907.
 
 ![Raumschach](https://img.shields.io/badge/Chess-3D%20Variant-58a6ff?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-## Игровой процесс
+## Gameplay
 
-- **Доска**: 5 горизонтальных уровней (A–E), по 25 клеток на каждом — всего 125 клеток
-- **Белые** начинают на уровнях A и B
-- **Чёрные** — на уровнях D и E
-- **Уровень C** пустой в начале игры
+- **Board**: 5 horizontal levels (A–E), 25 cells each — 125 cells in total
+- **White** starts on levels A and B
+- **Black** starts on levels D and E
+- **Level C** is empty at the start
 
-## Фигуры и ходы
+## Pieces and moves
 
-| Фигура | Обозначение | Ход |
-|--------|-------------|-----|
-| **Король** | K | Как ферзь, на 1 клетку (26 направлений) |
-| **Ферзь** | Q | Ладья + Слон + Единорог |
-| **Ладья** | R | По линиям (ранг, файл, вертикальный столбец) |
-| **Слон** | B | По диагоналям в координатных плоскостях |
-| **Единорог** | U | По 3D-диагоналям (пространственные диагонали) |
-| **Конь** | N | L-образный ход (0,1,2) в плоскостях |
-| **Пешка** | P | Вперёд/вверх (белые) или вперёд/вниз (чёрные) |
+| Piece    | Symbol | Move |
+|----------|--------|------|
+| **King**   | K | Like the Queen, one square (26 directions) |
+| **Queen**  | Q | Rook + Bishop + Unicorn |
+| **Rook**   | R | Along lines (rank, file, vertical column) |
+| **Bishop** | B | Along diagonals in coordinate planes |
+| **Unicorn**| U | Along 3D diagonals (space diagonals) |
+| **Knight** | N | L-shaped (0,1,2) leap within planes |
+| **Pawn**   | P | Forward/up (White) or forward/down (Black) |
 
-## Особенности правил
+## Rules
 
-- Нет рокировки
-- Нет двойного хода пешки и взятия на проходе
-- Пешки превращаются в ферзя на последней горизонтали
-- Цель — поставить мат королю противника
+- No castling
+- No pawn double-step or en passant
+- Pawns promote to Queen on the last rank
+- Objective: checkmate the opponent’s King
 
-## Запуск
+## Run locally
 
-Откройте `index.html` в браузере или используйте локальный сервер:
+Open `index.html` in a browser or use a local server:
 
 ```bash
 # Python 3
@@ -43,36 +43,20 @@ python -m http.server 8000
 npx serve .
 ```
 
-Затем перейдите по адресу `http://localhost:8000`.
+Then go to `http://localhost:8000`.
 
-## Технологии
+## Tech stack
 
 - HTML5, CSS3, Vanilla JavaScript
-- Без внешних зависимостей
+- No external dependencies
 
-## Ссылки
+## Links
 
-- [Raumschach на Chess Variants](https://www.chessvariants.org/3d.dir/3d5.html)
+- [Raumschach on Chess Variants](https://www.chessvariants.org/3d.dir/3d5.html)
 - [Wikipedia: Raumschach](https://en.wikipedia.org/wiki/Raumschach)
 
-## Публикация на GitHub
+Enable **GitHub Pages** (Settings → Pages → main branch) to play at `https://mulieris.github.io/Raumschach/`.
 
-```bash
-cd raumschach
-git init
-git add .
-git commit -m "Initial commit: Raumschach 3D Space Chess"
-git branch -M main
-git remote add origin https://github.com/mulieris/raumschach.git
-git push -u origin main
-```
-
-Создайте репозиторий на [GitHub](https://github.com/new) перед выполнением `git push`.
-
-### GitHub Pages
-
-Включите GitHub Pages в настройках репозитория (Settings → Pages → Source: main branch). Игра будет доступна по адресу `https://mulieris.github.io/raumschach/`.
-
-## Лицензия
+## License
 
 MIT
