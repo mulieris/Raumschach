@@ -63,7 +63,7 @@ git init
 git add .
 git commit -m "Initial commit: Raumschach 3D Space Chess"
 git branch -M main
-git remote add origin https://github.com/ВАШ_USERNAME/raumschach.git
+git remote add origin https://github.com/mulieris/raumschach.git
 git push -u origin main
 ```
 
@@ -71,7 +71,7 @@ git push -u origin main
 
 ### GitHub Pages
 
-Включите GitHub Pages в настройках репозитория (Settings → Pages → Source: main branch). Игра будет доступна по адресу `https://ВАШ_USERNAME.github.io/raumschach/`.
+Включите GitHub Pages в настройках репозитория (Settings → Pages → Source: main branch). Игра будет доступна по адресу `https://mulieris.github.io/raumschach/`.
 
 ## Лицензия
 
